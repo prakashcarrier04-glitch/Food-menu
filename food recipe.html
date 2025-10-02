@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Recipe</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        background-color: #fdfcfb;
+        color: #333;
+        padding: 20px;
+      }
+
+      div.container {
+        max-width: 800px;
+        margin: auto;
+        background-color: #fff;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      }
+
+      h1,
+      h3 {
+        color: #d35400;
+        text-align: center;
+        margin-bottom: 15px;
+      }
+
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        margin: 20px 0;
+      }
+
+      p,
+      li {
+        font-size: 1rem;
+        margin-bottom: 10px;
+      }
+
+      ul,
+      ol {
+        margin-left: 20px;
+        margin-bottom: 20px;
+      }
+
+      hr {
+        margin: 30px 0;
+        border: 0;
+        border-top: 2px dashed #ccc;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 30px;
+      }
+
+      table,
+      th,
+      td {
+        border: 1px solid #ccc;
+      }
+
+      th {
+        background-color: #f8f8f8;
+        color: #444;
+      }
+
+      th,
+      td {
+        padding: 12px;
+        text-align: left;
+      }
+
+      form {
+        margin-top: 20px;
+      }
+
+      input[type="text"],
+      textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 8px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 1rem;
+      }
+
+      input[type="submit"] {
+        background-color: #e67e22;
+        color: #fff;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1rem;
+      }
+
+      input[type="submit"]:hover {
+        background-color: #d35400;
+      }
+
+      @media (max-width: 768px) {
+        div.container {
+          padding: 15px;
+        }
+
+        h1,
+        h3 {
+          font-size: 1.5rem;
+        }
+
+        input[type="text"],
+        textarea {
+          font-size: 0.95rem;
+        }
+        input[type="submit"],
+        button[type="submit"] {
+          background-color: #e67e22;
+          color: #fff;
+          border: none;
+          padding: 10px 25px;
+          border-radius: 6px;
+          font-size: 1rem;
+          font-weight: bold;
+          cursor: pointer;
+          transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        input[type="submit"]:hover,
+        button[type="submit"]:hover {
+          background-color: #d35400;
+          transform: scale(1.05);
+        }
+
+        input[type="submit"]:active,
+        button[type="submit"]:active {
+          background-color: #c84300;
+          transform: scale(0.98);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <center>
+        <h1>Chicken Biryani</h1>
+        <p><strong>A Tasty Biryani perfect for every occasion!</strong></p>
+      </center>
+      <hr />
+      <img
+        src="chicken biryani image.jpg"
+        alt="Chicken Biryani"
+        width="100%"
+        height="300"
+      />
+      <center>
+        <p>
+          "Homemade biryani is a flavorful, aromatic dish of spiced meat and
+          rice, cooked to perfection."
+        </p>
+      </center>
+      <hr />
+      <h3>Ingredients</h3>
+      <ul>
+        <li>Chicken(cut into pieces)</li>
+        <li>Basmati rice</li>
+        <li>Onions (sliced)</li>
+        <li>Tomatoes (chopped)</li>
+        <li>Garlic (minced)</li>
+        <li>Ginger (minced)</li>
+        <li>Yogurt</li>
+        <li>
+          Biryani masala (or a mix of spices like cumin, coriander, cardamom,
+          cloves, cinnamon, and bay leaves)
+        </li>
+        <li>Turmeric powder</li>
+        <li>Chili powder</li>
+        <li>Garam masala</li>
+        <li>Fresh coriander leaves (chopped)</li>
+        <li>Mint leaves (chopped)</li>
+        <li>Salt</li>
+        <li>Cooking oil or ghee</li>
+        <li>Saffron (soaked in milk, optional)</li>
+        <li>Water or chicken broth (for cooking the rice)</li>
+        <li>Lemon juice (optional, for added tang)</li>
+      </ul>
+      <hr />
+      <h3>Preparation Steps</h3>
+      <ol>
+        <li>
+          In a bowl, mix chicken pieces with yogurt, ginger-garlic paste, chili
+          powder, turmeric powder, garam masala, salt, and a bit of lemon juice.
+        </li>
+        <li>
+          Let it marinate for at least 30 minutes (preferably 1-2 hours for more
+          flavor).
+        </li>
+        <li>
+          Rinse 1 ½ cups of basmati rice under cold water until the water runs
+          clear.
+        </li>
+        <li>Soak the rice in water for about 30 minutes.</li>
+        <li>
+          In a pot, bring water to a boil, add salt, and cook the rice until
+          it's 70-80% done. Drain and set aside.
+        </li>
+        <li>In a large pan or pot, heat some oil or ghee.</li>
+        <li>
+          Fry thinly sliced onions until golden brown and crispy. Remove half
+          for garnishing and set aside.
+        </li>
+        <li>
+          In the same pan with some oil or ghee, sauté ginger and garlic until
+          fragrant.
+        </li>
+        <li>Add chopped tomatoes and cook until they soften.</li>
+        <li>
+          Add the marinated chicken, and cook until the chicken is 80% cooked
+          (about 10-12 minutes).
+        </li>
+        <li>
+          In the pan with the partially cooked chicken, layer the 70-80% cooked
+          rice over it.
+        </li>
+        <li>
+          Sprinkle garam masala, chopped mint leaves, coriander leaves, and
+          saffron milk (optional) over the rice.
+        </li>
+        <li>Add a few fried onions on top.</li>
+        <li>
+          Cover the pan with a tight-fitting lid or seal it with dough to trap
+          the steam.
+        </li>
+        <li>
+          Cook on low heat for 20-25 minutes, allowing the flavors to meld
+          together.
+        </li>
+        <li>
+          Once done, gently fluff the biryani, mixing the layers of rice and
+          chicken.
+        </li>
+        <li>Garnish with the remaining fried onions and fresh herbs.</li>
+        <li>Serve hot with raita or salad on the side.</li>
+      </ol>
+      <hr />
+      <h3>Nutritional Information</h3>
+      <table border="2" width="100%">
+        <tr>
+          <th>Nutrient</th>
+          <th>Amount per serving</th>
+        </tr>
+        <tr>
+          <td>Calories</td>
+          <td>450-550 kcal</td>
+        </tr>
+        <tr>
+          <td>Protein</td>
+          <td>30-35 grams</td>
+        </tr>
+        <tr>
+          <td>Carbohydrates</td>
+          <td>50-60 grams</td>
+        </tr>
+        <tr>
+          <td>Fat</td>
+          <td>15-20 grams</td>
+        </tr>
+        <tr>
+          <td>Fiber</td>
+          <td>2-3 grams</td>
+        </tr>
+        <tr>
+          <td>Cholesterol</td>
+          <td>70-80 mg</td>
+        </tr>
+        <tr>
+          <td>Sodium</td>
+          <td>600-800 mg</td>
+        </tr>
+        <tr>
+          <td>Sugar</td>
+          <td>3-5 grams</td>
+        </tr>
+      </table>
+      <hr />
+      <h3>Share Your Feedback</h3>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" placeholder="Enter Your Name." /><br /><button
+          type="submit"
+        >
+          submit</button
+        ><br />
+        <label for="Feeback">Feedback:</label><br />
+        <textarea
+          id="textarea"
+          name="textarea"
+          rows="5"
+          placeholder="Enter Your Feedback.."
+        ></textarea>
+        <button type="submit">submit</button><br />
+      </form>
+    </div>
+  </body>
+</html>
